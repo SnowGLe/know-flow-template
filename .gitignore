@@ -1,0 +1,27 @@
+# 本地密钥与配置
+.env
+.env.*
+*.key
+secrets*
+
+# 运行产物 / 缓存
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+
+# 个人数据（不要提交）
+data/
+archive/
+transcripts/
+cards/
+_tmp_fetched/
+_repo_clones/
+
+# 备份
+*.bak
+*.bak-*
+_merge_backup/
+
+# 本地核对记录（不进仓库）
+_audit/
