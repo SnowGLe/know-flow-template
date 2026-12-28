@@ -1,0 +1,8 @@
+{
+  "upstream": "know-flow",
+  "upstream_version": "2.7.3",
+  "upstream_fingerprint": "dc27d697bc215e24ad8a92fc39c93ffc03733fa567be1b9dc795375c2c34d2aa",
+  "template_version": "1.0.0",
+  "synced_at": "2026-12-28",
+  "note": "upstream_fingerprint = sha256 over sorted 'relpath<TAB>sha256' of upstream effective files (excluding _merge_backup and *.bak-*)"
+}

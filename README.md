@@ -2,6 +2,7 @@
 
 > 把「读完就忘」变成「读完能用」的知识处理技能模板：**读取 → 求真 → 评级 → 利用 → 沉淀**。
 > 从一套个人实战知识流水线抽取方法论、闸门与模板，**剥离全部个人数据、本机路径与实现脚本**后的可移植版本。
+> 当前版本 **v1.0.0**（[变更记录](CHANGELOG.md) · [上游基线](UPSTREAM.json)）
 
 ---
 
@@ -18,6 +19,9 @@
 ```
 know-flow-template/
 ├── SKILL.md                     # 主文件：总纲 / 架构 / 利用矩阵 / 闸门 / SOP 骨架 / 改造清单
+├── VERSION                      # 当前版本号（SemVer）
+├── CHANGELOG.md                 # 变更记录（每条注明上游知流版本）
+├── UPSTREAM.json                # 上游知流版本 / 指纹 / 最近同步日期
 ├── README.md                    # 本文件
 ├── LICENSE                      # MIT
 ├── sources_watchlist.md         # 信源清单模板（Follow Builders）
@@ -70,6 +74,13 @@ know-flow-template/
 - 不是 RAG 框架 / 不是爬虫库 / 不绑定任何模型或存储产品。
 - 不提供「一键脚本」：方法论、闸门、模板才是核心；实现随你的技术栈而定。
 - 不鼓励无脑抓取：受 `collect.md` 的合规红线与低频纪律约束。
+
+## 版本与变更
+
+- 当前版本见 [`VERSION`](VERSION)，变更见 [`CHANGELOG.md`](CHANGELOG.md)，上游基线见 [`UPSTREAM.json`](UPSTREAM.json)。
+- 版本规则（SemVer）：`MAJOR` 结构不兼容 · `MINOR` 同步上游知流实质更新 · `PATCH` 措辞 / 纠错。
+- 公开模板与私有上游「知流」解耦维护：`UPSTREAM.json` 的 `upstream_version` 记录同步时的上游版本，`SKILL.md` frontmatter 的 `version` 与 `VERSION` 保持一致。
+- 发布按语义化版本打 tag（`vX.Y.Z`），每个 tag 对应一条 CHANGELOG 记录。
 
 ## 许可
 

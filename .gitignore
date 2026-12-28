@@ -23,5 +23,6 @@ _repo_clones/
 *.bak-*
 _merge_backup/
 
-# 本地核对记录（不进仓库）
+# 本地核对记录与同步工具（不进仓库）
 _audit/
+_sync/

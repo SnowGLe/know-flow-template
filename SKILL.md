@@ -1,6 +1,7 @@
 ---
 name: know-flow
 version: 1.0.0
+upstream_version: 2.7.3
 description: 知流（know-flow）· 通用知识工作流技能模板：把链接、文本、音视频转成结构化归档，经求真校验、评级、Aha 提炼后进入利用与沉淀（读取 → 求真 → 评级 → 利用 → 沉淀）。触发："读取这个链接""网页归档""提炼核心/Aha金句""批量归档外部文章""音视频转写提炼""知识库发芽"。
 skill_domain: personal/knowledge
 ---
