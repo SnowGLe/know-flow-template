@@ -1,7 +1,7 @@
 ---
 name: know-flow
-version: 1.2.0
-upstream_version: 2.9.1
+version: 1.2.1
+upstream_version: 2.9.2
 description: 知流（know-flow）· 通用知识工作流技能模板：把链接、文本、音视频转成结构化归档，经求真校验、评级、Aha 提炼后进入利用与沉淀（读取 → 求真 → 评级 → 利用 → 沉淀）。触发："读取这个链接""网页归档""提炼核心/Aha金句""批量归档外部文章""音视频转写提炼""知识库发芽"。
 skill_domain: personal/knowledge
 ---
@@ -124,6 +124,7 @@ skill_domain: personal/knowledge
 ## 治理四刀（闭环）与增长纪律
 
 - **治理四刀**：① 常青化修订（超 90 天未修订的卡片进复审候选）② 自动召回钩子（决策 / 看板 / 关键问答先 recall 再作答）③ 归档库矛盾检测（主题聚类 + 对立词对，只列锚点不判谁对）④ 双索引对账。→ `references/governance.md`
+- **体检与自检判据**：判据要会失败（一条一断言，退出码非 0 即失败）；汇总计数缺键时按明细现算，不得留空值；体检只读、不回写库内文件。→ `references/governance.md`
 - **增长纪律**：一源一卡（同一源文章优先 1 张卡，最多 2 张）；含 TODO 占位的草稿卡不进召回；卡 / 文比 >2.0 触发膨胀告警；发芽卡统一落点。→ `references/growth.md`
 
 ## 标准操作流程（SOP · 骨架）
