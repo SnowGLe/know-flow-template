@@ -2,7 +2,7 @@
 
 > 把「读完就忘」变成「读完能用」的知识处理技能模板：**读取 → 求真 → 评级 → 利用 → 沉淀**。
 > 从一套个人实战知识流水线抽取方法论、闸门与模板，**剥离全部个人数据、本机路径与实现脚本**后的可移植版本。
-> 当前版本 **v1.2.1**（[变更记录](CHANGELOG.md) · [上游基线](UPSTREAM.json)）
+> 当前版本 **v1.3.0**（[变更记录](CHANGELOG.md) · [上游基线](UPSTREAM.json)）
 
 ---
 
@@ -30,7 +30,7 @@ know-flow-template/
     ├── README.md                # references 索引
     ├── truth-check.md           # 求真校验：L0–L3 分级、七值证据标签、两个专项核验
     ├── rating.md                # 评级：S/A/B/C、配额、软文封顶、二维评级（📌战略储备）
-    ├── utilization.md           # 利用方式矩阵六路、行动台账、利用看板
+    ├── utilization.md           # 利用方式矩阵六路、行动台账（单一写入口纪律）、召回采纳登记、利用看板
     ├── output-contract.md       # 四类强制产出 + 质量六条 + DoD + 可复查五段
     ├── borrow-evolution.md      # 借鉴进化：三类资产、Meta-Loop
     ├── tri-modal.md             # 三模态读取：文本/音频/视频双通道/Office/视觉通道纪律/降级矩阵

@@ -3,6 +3,13 @@
 本模板的版本号独立于私有上游「知流（know-flow）」；每条记录注明对应的上游版本。
 版本规则见 README「版本与变更」：`MAJOR` 结构不兼容 · `MINOR` 同步上游实质更新 · `PATCH` 措辞 / 纠错。
 
+## [1.3.0] - 2027-01-02
+
+- 同步上游知流 v2.9.2（上游未 bump 版本，2027-01-01 修订了主文件与运维章）：
+  - **利用台账写入纪律（单一真相源 · 单一写入口）**：写入走同一入口（持锁 + 原子替换 + 自动同步全部镜像），**禁写镜像**（写镜像会被漂移同步覆盖 → done 回滚成 pending）；多条写入路径都先写真相源 → `references/utilization.md`；SKILL.md 利用矩阵补注 + `references/pitfalls.md` 补一条
+  - **召回度量与目录摘要**：召回「采纳登记」（命中 ≠ 被用，追加 adopt 事件算采纳率）；目录级 L0/L1 摘要（规则生成、0 元、离线，默认 dry-run）；下划线开头基建件不进召回 → `references/utilization.md`、`references/growth.md`
+  - **动作筛选与验证次序**：tasks 硬闸 0–2 条、空泛动词开头一律丢弃、全被丢则写「无法直接嫁接」不造伪任务；改热链路先离线单测、再真跑一篇 → `references/utilization.md`、`references/governance.md`、`references/pitfalls.md`
+
 ## [1.2.1] - 2026-12-31
 
 - 同步上游知流 v2.9.2（纯修正，不改口径）：`references/governance.md` 新增「体检与自检判据纪律」——判据要会失败（断言，退出码非 0 即失败）；汇总计数缺键时按明细现算、不得留空值；体检只读不回写；SKILL.md 治理节补一条
